@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Game Downloads</title>
+</head>
+<body>
+  <h1>Download Your Favorite Games</h1>
+  <ul>
+    <li><a href="https://education.minecraft.net/get-started/download" target="_blank">Download Minecraft Education</a></li>
+    <li><a href="https://www.roblox.com/download" target="_blank">Download Roblox</a></li>
+  </ul>
+</body>
+</html>
